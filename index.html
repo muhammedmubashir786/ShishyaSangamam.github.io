@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shishya Sangamam – Entry Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="hero">
+            <h1 class="animate-fade-in">Shishya Sangamam</h1>
+            <h2 class="animate-fade-in delay-1">Entry Registration</h2>
+            <p class="subtitle animate-fade-in delay-2">പരിപാടിയിൽ പ്രവേശിക്കുന്നവരുടെ പേര്, ഫോൺ നമ്പർ മാത്രം
+                രേഖപ്പെടുത്തുന്നു</p>
+        </header>
+
+        <section class="registration-form card animate-slide-up">
+            <form id="entryForm"
+                action="https://docs.google.com/forms/d/e/1FAIpQLSckiZIOdu-OLYJmTk9A_SE54XdUg351DisBcAXzM1dgCn6yRQ/formResponse"
+                method="POST" target="hidden_iframe">
+
+                <div class="form-group">
+                    <label for="name">Full Name (പൂർണ്ണ പേര്)</label>
+                    <input type="text" id="name" name="entry.555072265" placeholder="Enter Full Name" required
+                        autocomplete="off" class="animate-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number (മൊബൈൽ നമ്പർ)</label>
+                    <input type="tel" id="mobile" name="entry.2093481598" placeholder="Enter Mobile Number"
+                        pattern="[0-9]*" required autocomplete="off" class="animate-input delay-1">
+                </div>
+
+                <button type="submit" class="submit-btn animate-pulse">Entry Register</button>
+
+            </form>
+
+            <div id="successMessage" class="success-message hidden">
+                <div class="success-icon">✓</div>
+                Registration Successful!
+            </div>
+
+        </section>
+
+        <!-- Hidden iframe to capture the form submission without redirection -->
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"
+            onload="if(submitted) {window.location='index.html';}"></iframe>
+
+        <footer>
+            <p class="privacy-notice">ഈ വിവരങ്ങൾ പരിപാടിയുടെ ഹാജർ രേഖപ്പെടുത്തുന്നതിനായി മാത്രം ഉപയോഗിക്കുന്നതാണ്.</p>
+            <p class="org-name">Darul Hikam Association</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
